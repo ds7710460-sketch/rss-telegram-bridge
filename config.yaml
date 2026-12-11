@@ -23,10 +23,10 @@ feeds:
     url: "https://feeder.co/pt/discover/0761ec3835/conjur-com-br"
     enabled: true
   
-  # Other feeds (disabled by default)
-  - name: "Hacker News"
-    url: "https://hnrss.org/frontpage"
-    enabled: false
+  
+  - name: "EDUSP"
+    url: "https://www.livrosabertos.edusp.usp.br/edusp/notification/getNotificationFeedUrl/rss"
+    enabled: true
   
   - name: "TechCrunch"
     url: "https://techcrunch.com/feed/"
